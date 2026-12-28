@@ -99,5 +99,5 @@ Schéma zapojení:
 Prototyp: 
 
 
-<img width="918" height="1628" alt="WhatsApp Image 2026-12-28 at 15 37 23" src="https://github.com/user-attachments/assets/c9b24874-46a1-4197-874e-82625213f173" />
+<img width="459" height="814" alt="WhatsApp Image 2026-12-28 at 15 37 23" src="https://github.com/user-attachments/assets/c9b24874-46a1-4197-874e-82625213f173" />
 
