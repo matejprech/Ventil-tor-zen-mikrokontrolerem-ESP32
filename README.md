@@ -27,7 +27,7 @@ Použité součástky:
 Schéma zapojení:
 
 
-<img width="651" height="353" alt="schema" src="https://github.com/user-attachments/assets/a33da1b9-bdb5-41c3-9caa-f4119c8cce29" />
+<img width="326" height="177" alt="schema" src="https://github.com/user-attachments/assets/a33da1b9-bdb5-41c3-9caa-f4119c8cce29" />
 
 
 
