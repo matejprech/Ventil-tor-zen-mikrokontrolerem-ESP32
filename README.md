@@ -32,6 +32,26 @@ Schéma zapojení:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Prototyp: 
 
 
